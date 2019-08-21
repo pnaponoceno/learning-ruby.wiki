@@ -29,7 +29,7 @@ Uma trilha interessante para uma base suficiente de Ruby seria:
 
 ### TDD
 
-- Depois coloco coisa aqui
+- [Tutorial TDD](https://github.com/pnaponoceno/learning-tdd)
 
 ### Rails
 
